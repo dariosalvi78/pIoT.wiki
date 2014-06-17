@@ -11,7 +11,7 @@ Content of this wiki:
 * Tutorial: program the server
 * Advanced topics
 * Todos and future work
-* FAQ
+* [FAQ](FAQ)
 
 
 This wiki is under construction, please be patient....
