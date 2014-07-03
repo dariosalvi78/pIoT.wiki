@@ -8,7 +8,7 @@ Content of this wiki:
 * Tutorial: build your nodes
 * Tutorial: program your nodes
 * Tutorial: program your base node
-* Tutorial: program the server
+* [Tutorial: program the server](Tutorial: program the server)
 * Advanced topics
 * Todos and future work
 * [FAQ](FAQ)
