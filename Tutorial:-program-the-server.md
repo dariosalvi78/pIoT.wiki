@@ -15,7 +15,10 @@ import project
 * put into pIoT.shared.messages package
 * for all data messages extend class DataMessage
 * for all actions extend class ActionMessage
-* although it should be already included by extending DataMessage or ActionMessage classes, add explicitly implements java.io.Serializable, org.dt.reflector.client.Reflectable (this is because GWT is fussy about it)
+* make sure is has a public constructor with no arguments
+* do not created nested types, always declare classes separately
+* do not use arrays, use some implementation of List instead (e.g. ArrayList)
+* when importing other types, make sure they are serializable
 * add your data message classes into SerialServiceImpl, in the constructor:
 ```
 public SerialServiceImpl(){
