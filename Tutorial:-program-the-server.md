@@ -1,14 +1,16 @@
-# Introduction
+# Tutorial: program the server
+
+## Introduction
 
 the piot server is...
 
-# Setup the environment
+## Setup the environment
 
 download Eclipse
 download repo
 import project
 
-# Code your messages
+## Code your messages
 
 * put into pIoT.shared.messages package
 * for all data messages extend class DataMessage
