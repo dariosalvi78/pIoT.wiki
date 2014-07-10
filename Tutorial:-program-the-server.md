@@ -12,10 +12,19 @@ import project
 
 ## Code your messages
 
+Messages that are exchanged between nodes and the server have to be modelled in Java classes.
+This basically means that every struct you define in your Arduino sketches as a message, then mapped to a Json message, has to be also represented as a Java class.
+
+There is a set of rules that you have to follow in order for the web interface to be able to render your objects without having you to implement the view.
+Unfortunately this is the price you have to pay for it, but in the end the rules are quite simple to follow.
+
 * put into pIoT.shared.messages package
 * for all data messages extend class DataMessage
 * for all actions extend class ActionMessage
 * make sure is has a public constructor with no arguments
+* make the class implement Serializable and Reflectable
+* you have to implement the clone() method
+* in subclasses of ActionMessage you have to override the getExample() method
 * do not created nested types, always declare classes separately
 * do not use arrays, use some implementation of List instead (e.g. ArrayList)
 * when importing other types, make sure they are serializable
