@@ -23,7 +23,6 @@ Unfortunately this is the price you have to pay for it, but in the end the rules
 * for all actions extend class ActionMessage
 * make sure is has a public constructor with no arguments
 * make the class implement Serializable and Reflectable
-* you have to implement the clone() method
 * in subclasses of ActionMessage you have to override the getExample() method
 * do not created nested types, always declare classes separately
 * do not use arrays, use some implementation of List instead (e.g. ArrayList)
