@@ -34,4 +34,14 @@ public SerialServiceImpl(){
     ObjectParser.addClassType(DataMessage.class);
     ObjectParser.addClassType(MyDataMessage.class); <--- ADD YOUR CLASS HERE
 ```
+* add your action message examples into ActionsServiceImpl, in the getActionMessageExamples() mehtod
+```
+@Override
+public ArrayList<ActionMessage> getActionMessageExamples() {
+	ArrayList<ActionMessage> examples = new ArrayList<ActionMessage>();
+	//ADD HERE EXAMPLES
+	examples.add(ActionMessage.getExample());
 
+	return examples;
+}
+```
