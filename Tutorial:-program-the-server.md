@@ -40,7 +40,7 @@ public SerialServiceImpl(){
 public ArrayList<ActionMessage> getActionMessageExamples() {
 	ArrayList<ActionMessage> examples = new ArrayList<ActionMessage>();
 	//ADD HERE EXAMPLES
-	examples.add(ActionMessage.getExample());
+	examples.add(MyActionMessage.getExample());  <--- ADD YOUR EXAMPLE HERE
 
 	return examples;
 }
