@@ -22,9 +22,10 @@ Unfortunately this is the price you have to pay for it, but in the end the rules
 * for all data messages extend class DataMessage
 * for all actions extend class ActionMessage
 * make sure is has a public constructor with no arguments
-* make the class implement Serializable and Reflectable
+* create getters and setters for all properties, Java bean style
 * in subclasses of ActionMessage you have to override the getExample() method
 * do not created nested types, always declare classes separately
+* if you include extra classes in your message, make sure these implement Serializable and Reflectable
 * do not use arrays, use some implementation of List instead (e.g. ArrayList)
 * when importing other types, make sure they are serializable
 * add your data message classes into SerialServiceImpl, in the constructor:
