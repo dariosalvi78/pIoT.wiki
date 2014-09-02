@@ -4,7 +4,7 @@ pIoT is an open source pico/personal framework for the Internet of Things (IoT).
 
 Content of this wiki:
 
-* Design principles
+* [Design principles](https://github.com/dariosalvi78/pIoT/wiki/Design-principles)
 * Tutorial: build your nodes
 * Tutorial: program your nodes
 * Tutorial: program your base node
