@@ -3,12 +3,15 @@ The main objective of this project is:
 
 Therefore it offers:
 
-- A Hardware design that should include both a microcontroller and a wireless transmission module that has to cost less than 5€ in total
-- A library for programming the microcontrollers
-- A server application for observing data and setting up rules for controlling the devices
+- A **hardware design** that should include both a microcontroller and a wireless transmission module that has to cost less than 5€ in total
+- A library for programming the **microcontroller**
+- A **server application** for observing data and setting up rules for controlling the devices
 
 The general topology of the network is star-shaped.
-There is a computer, responsible for saving data and controlling all the devices, which is connected to a node that acts as a gateway. All other nodes can communicate to the gateway and among each other. For the moment only point-to-point communications are foreseen.
+There is a computer, responsible for saving data and controlling all the devices, which is connected to a node that acts as a gateway.
+We will call the computer the _server_ from now on and the gateway the _base_.
+All other nodes can communicate to the base and among each other.
+For the moment only point-to-point communications are foreseen (no network layer).
 
 The nodes exchange messages in binary format, while the communication between the gateway and the server uses JSON.
 
